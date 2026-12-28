@@ -37,6 +37,7 @@ No external libraries or build tools are required.
 form-inside-table-layout/
 ├── form.html    # Form structure and controls
 ├── styles.css   # Responsive layout and form styling
+├── form-demo.js # Displays a no-data-submitted demo message
 ├── README.md
 └── LICENSE
 ```
@@ -49,6 +50,7 @@ form-inside-table-layout/
 - **CSS Grid:** creates a structured form layout.
 - **Media queries:** adapt the layout to narrower screens.
 - **Focus styles:** make the currently focused input easier to identify.
+- **Demo JavaScript:** prevents form submission and announces that no data was sent or saved.
 
 ## Limitations and privacy
 
