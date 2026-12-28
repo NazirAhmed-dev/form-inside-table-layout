@@ -13,7 +13,7 @@
 <p class="eyebrow">HTML FUNDAMENTALS</p>
 <h1>Form Controls Practice</h1>
 <p class="intro">A compact demonstration of common form elements, labels and browser validation.</p>
-<form>
+<form id="registration-form" action="#" method="post">
 <div class="grid">
 <label>First name<input type="text" name="firstName" required placeholder="Your first name"></label>
 <label>Last name<input type="text" name="lastName" required placeholder="Your last name"></label>
@@ -29,9 +29,11 @@
 </div>
 <div class="actions"><button type="submit">Submit</button><button type="reset" class="reset">Reset</button></div>
 </form>
+<p class="form-status" id="form-status" role="status" aria-live="polite"></p>
 <p class="footnote">Practice interface only. No information is sent to or stored on a server.</p>
 </section>
 <footer>Created by Nazir Ahmed · HTML and CSS practice</footer>
 </main>
+  <script src="form-demo.js" defer></script>
 </body>
 </html>
