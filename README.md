@@ -1,39 +1,42 @@
-# Form Inside Table Layout
+# Form Controls Practice
 
-A small HTML practice project demonstrating form controls arranged in an HTML table.
-
-## Concepts covered
-
-- HTML form structure
-- Text and password inputs
-- Radio buttons and checkboxes
-- Select dropdowns
-- File, date/time, color, and URL input types
-- Submit and reset controls
-- Table rows and cells for layout practice
+A responsive HTML and CSS exercise for learning common form elements and their correct structure.
 
 ## Run locally
 
 1. Clone or download this repository.
-2. Open `form.html` in any modern web browser.
+2. Open `form.html` in a modern browser.
+3. Keep `styles.css` in the same directory.
 
-No dependencies or build tools are required.
+No dependencies or build tools are needed.
 
-## Technology
+## What you can explore
 
-- HTML
+- Text, email and password inputs
+- Radio buttons and checkboxes
+- Select dropdowns
+- URL, file, date/time and colour inputs
+- Required-field and minimum-length browser validation
+- Responsive layout for desktop and mobile screens
 
-## Note
+## Technologies
 
-This is a beginner learning exercise. The form is a front-end demonstration only; it does not submit data to a backend or save information to a database.
+- HTML5
+- CSS3
 
-## Possible next steps
+## Files
 
-- Use CSS Grid or Flexbox instead of a table for page layout.
-- Add proper labels, input names, and accessible form structure.
-- Validate and correct the HTML.
-- Make the form responsive for mobile screens.
+```text
+form-inside-table-layout/
+├── form.html
+├── styles.css
+└── README.md
+```
+
+## Project scope
+
+This is a front-end learning demonstration. It does not connect to a backend or database and does not store submitted information.
 
 ---
 
-Built while practising the fundamentals of front-end web development.
+Created by **Nazir Ahmed** as part of my front-end development practice.
